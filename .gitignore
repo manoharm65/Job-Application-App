@@ -1,0 +1,22 @@
+# dependencies
+**/node_modules/
+
+# builds
+client/dist/
+
+# env
+server/.env
+
+# sqlite
+server/*.sqlite
+server/*.sqlite-journal
+server/*.sqlite-wal
+server/*.sqlite-shm
+server/data.sqlite
+
+# logs
+npm-debug.log*
+
+# local submission artifacts
+submission-5files/
+submission-5files.zip

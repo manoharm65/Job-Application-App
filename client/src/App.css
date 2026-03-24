@@ -1,0 +1,247 @@
+.appShell {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--nav);
+  border-bottom: 1px solid var(--nav-border);
+  box-shadow: var(--shadow);
+}
+
+.navInner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navRight {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navLink {
+  padding: 8px 10px;
+  border-radius: 10px;
+  color: var(--nav-text);
+  opacity: 0.92;
+}
+
+.navLink:hover {
+  text-decoration: none;
+  opacity: 1;
+}
+
+.navLinkActive {
+  background: rgba(255, 255, 255, 0.14);
+  outline: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.container {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 18px 12px 40px;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0 16px;
+}
+
+.pageTitle {
+  margin: 0;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.card {
+  border: 1px solid var(--panel-border);
+  border-radius: 14px;
+  background: var(--panel);
+  padding: 14px;
+  box-shadow: var(--shadow);
+  transition: transform 140ms ease, border-color 140ms ease;
+}
+
+.cardHighlight {
+  border-color: var(--highlight-border);
+  background: linear-gradient(0deg, var(--highlight-bg), rgba(255, 255, 255, 0) 60%), var(--panel);
+}
+
+.card:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent-border);
+}
+
+.grid {
+  display: grid;
+  gap: 12px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.title {
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+.muted {
+  color: var(--text);
+  opacity: 0.72;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  color: var(--text-h);
+  font-size: 14px;
+  line-height: 1;
+}
+
+.badgeWarm {
+  background: var(--warm-bg);
+  border: 1px solid var(--warm-border);
+}
+
+.badgeHighlight {
+  background: var(--highlight-bg);
+  border: 1px solid var(--highlight-border);
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+.formRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.input,
+.textarea,
+.select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--panel-border);
+  background: var(--panel);
+  color: var(--text-h);
+  transition: outline-color 140ms ease, border-color 140ms ease, background 140ms ease;
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.textarea {
+  resize: vertical;
+}
+
+.button {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(37, 99, 235, 0.65);
+  background: var(--accent);
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: transform 120ms ease, border-color 140ms ease, background 140ms ease;
+}
+
+.button:hover {
+  border-color: rgba(37, 99, 235, 0.85);
+  transform: translateY(-1px);
+}
+
+.buttonSecondary {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--panel-border);
+  background: var(--panel);
+  color: var(--text-h);
+  cursor: pointer;
+  transition: transform 120ms ease, outline-color 140ms ease;
+}
+
+.buttonSecondary:hover {
+  outline: 1px solid var(--border);
+  transform: translateY(-1px);
+}
+
+.buttonDanger {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--danger-border);
+  background: var(--danger-bg);
+  color: var(--text-h);
+  cursor: pointer;
+  transition: transform 120ms ease, outline-color 140ms ease;
+}
+
+.buttonDanger:hover {
+  outline: 1px solid var(--danger-border);
+  transform: translateY(-1px);
+}
+
+.button:disabled,
+.buttonSecondary:disabled,
+.buttonDanger:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.notice {
+  margin: 8px 0 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--social-bg);
+  color: var(--text-h);
+}
+
+.noticeError {
+  border-color: var(--danger-border);
+  background: var(--danger-bg);
+}
+
+.footerText {
+  margin-top: 12px;
+}
